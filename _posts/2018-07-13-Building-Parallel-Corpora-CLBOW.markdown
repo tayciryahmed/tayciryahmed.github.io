@@ -31,11 +31,26 @@ in the multidimensional representation space.
 Although most recent research [works](https://arxiv.org/abs/1710.04087) focus on multilingual word embeddings as a numerical representation of text data, here we present a generalization of
 Bag-Of-Words to a cross-lingual setup, where we represent all documents in the same space irrespectively of their language. Below is the explicit implementation of the algorithm:
 
-![Implementation of CLBOW: Cross-Lingual Bag of Words](/assets/img/algo1.png)
+```text
+Input:  a document in any language, and a multilingual dictionary
+Output: a cross-lingual numerical representation of the document
+
+vector ← zeros
+for entry in cross-lingual dictionary:
+    for language in languages:
+        if entry.language in document:
+            vector.entry ← vector.entry + 1
+```
+*Algorithm 1: CLBOW, cross-lingual bag of words*
 
 Illustration of Cross-Lingual Bag-Of-Words (CLBOW):
 
-<img src="/assets/img/cbow.png" alt="Illustration of CLBOW: Cross-Lingual Bag-Of-Words" width="700"/>
+| | banque<br>bank | école<br>school | réunion<br>meeting | … | amélioration<br>improvement |
+|---|:---:|:---:|:---:|:---:|:---:|
+| | 1 | 0 | 1 | … | 1 |
+| **Doc A** | **1** | **1** | **0** | … | **0** |
+| … | … | … | … | … | … |
+| **Doc B** | **1** | **0** | **1** | … | **1** |
 
 Notes:
 * In the above illustration, the decoding of only two languages is presented for simplicity purposes; nevertheless the suggested implementation is extended to many languages.
@@ -65,7 +80,38 @@ can be represented as the following:
 Below is the detailed algorithm:
 
 
-![Multilingual document matching](/assets/img/algo2.png)
+```text
+Input:  a pool of unmatched multilingual documents
+Output: classes of equivalence, each holding the versions of one document
+        in different languages
+
+matrix ← numerical representation of the documents
+selected_matches ← empty list
+
+for document in documents:
+    matrix.document.vector ← cross-lingual BOW representation
+    matrix.document.lang   ← detected language
+    matrix.document.length ← number of words
+
+for doc_a in documents:
+    matches ← empty dict
+    for doc_b in documents:
+        relative_length ← max(doc_b.length, doc_a.length)
+                          / min(doc_b.length, doc_a.length)
+        if doc_a.lang ≠ doc_b.lang and relative_length ≤ threshold_ab:
+            dis_ab ← cosine distance(doc_b.vector, doc_a.vector)
+            if dis_ab ≤ threshold_dis:
+                if doc_b.lang ∈ matches:
+                    if matches.doc_b.lang.dis < dis_ab:
+                        matches.doc_b.lang.dis  ← dis_ab
+                        matches.doc_b.lang.pred ← doc_b
+                else:
+                    matches.doc_b.lang      ← empty dict
+                    matches.doc_b.lang.dis  ← dis_ab
+                    matches.doc_b.lang.pred ← doc_b
+    selected_matches ← selected_matches + matches
+```
+*Algorithm 2: multilingual document matching*
 
 
 To build bilingual corpora, I consider sequentially pairs of languages. Then on each pair of documents, I apply sentence alignment using the algorithm [BLEUAlign](http://mt-archive.info/AMTA-2010-Sennrich.pdf). This will provide a bilingual parallel corpus for each data source relevant to a specific domain. These corpora are then used to train and specialize machine translation systems and using them enabled a good enhancement in [BLEU](https://www.aclweb.org/anthology/P02-1040) score. Generally, if ∆BLEU is the difference between the BLEU on a standard dataset and a specialized dataset of the general model, you should expect to gain around ∆BLEU on the specialized dataset using the augmented model.
