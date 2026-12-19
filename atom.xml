@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Taycir Yahmed - Articles</title>
+    <description>Senior Software Engineer at Amazon, working on speech and generative AI.</description>
+    <link>
+    https://tayciryahmed.github.io</link>
+    
+      
+      <item>
+        <title>Mastering the Tech Interview: A Practical Guide, from Junior to Staff</title>
+        
+          <description>&lt;p&gt;I’ve been on both sides of technical interviews: as a candidate at companies including Amazon, Apple, Google, Microsoft and LinkedIn, and as an interviewer. My onsite-to-offer rate has been over 80%. People often ask me how to prepare, so this guide collects what I tell them. I updated it in 2026 with a section on senior and staff interviews.&lt;/p&gt;
+
+</description>
+        
+        <pubDate>Mon, 27 May 2024 10:30:36 +0000</pubDate>
+        <link>
+        https://tayciryahmed.github.io/tech-interviews-guide</link>
+        <guid isPermaLink="true">https://tayciryahmed.github.io/tech-interviews-guide</guid>
+      </item>
+      
+    
+      
+      <item>
+        <title>ACL 2020 Highlights: Interpretability, Evaluation and more.</title>
+        
+          <description>&lt;p&gt;This post discusses highlights of the main conference of the 2020 Annual Meeting of the Association for Computational Linguistics (ACL 2020). The conference accepted 779 papers with an acceptance rate of 22.7%, had 25 tracks along with demo sessions, virtual meetups and mentoring sessions.&lt;/p&gt;
+
+</description>
+        
+        <pubDate>Fri, 17 Jul 2020 21:03:36 +0000</pubDate>
+        <link>
+        https://tayciryahmed.github.io/acl2020</link>
+        <guid isPermaLink="true">https://tayciryahmed.github.io/acl2020</guid>
+      </item>
+      
+    
+      
+      <item>
+        <title>ACL 2019 Highlights</title>
+        
+          <description>&lt;p&gt;This post discusses highlights of the main conference of the 2019 Annual Meeting of the Association for Computational Linguistics (ACL 2019). Note that these notes are written with business applications in mind.&lt;/p&gt;
+
+</description>
+        
+        <pubDate>Thu, 01 Aug 2019 21:03:36 +0000</pubDate>
+        <link>
+        https://tayciryahmed.github.io/acl2019</link>
+        <guid isPermaLink="true">https://tayciryahmed.github.io/acl2019</guid>
+      </item>
+      
+    
+      
+      <item>
+        <title>EMNLP 2018 Highlights</title>
+        
+          <description>&lt;p&gt;In this post, I share my notes from the conference on Empirical Methods for Natural Language Processing, which took place in Brussels, Belgium, from October 31&lt;sup&gt;th&lt;/sup&gt; to November 4&lt;sup&gt;th&lt;/sup&gt; 2018. The tutorials, workshops and collocated conferences took place on the first two days. The main conference took place from November 2&lt;sup&gt;nd&lt;/sup&gt; to November 3&lt;sup&gt;rd &lt;/sup&gt;2018.&lt;/p&gt;
+
+</description>
+        
+        <pubDate>Wed, 05 Dec 2018 10:25:36 +0000</pubDate>
+        <link>
+        https://tayciryahmed.github.io/emnlp2018</link>
+        <guid isPermaLink="true">https://tayciryahmed.github.io/emnlp2018</guid>
+      </item>
+      
+    
+      
+      <item>
+        <title>Building Parallel Corpora Using Cross-Lingual BOW</title>
+        
+          <description>&lt;p class=&quot;tldr&quot;&gt;&lt;strong&gt;In short:&lt;/strong&gt; Low-resource and domain-specific translation needs parallel data that often doesn’t exist. CLBOW represents documents in different languages in one bag-of-words space, matches each document with its closest translation, then aligns their sentences to build a parallel corpus. &lt;a href=&quot;/pdfs/clbow.pdf&quot;&gt;Read the paper (PDF)&lt;/a&gt;.&lt;/p&gt;
+
+</description>
+        
+        <pubDate>Fri, 13 Jul 2018 07:25:36 +0000</pubDate>
+        <link>
+        https://tayciryahmed.github.io/Building-Parallel-Corpora-CLBOW</link>
+        <guid isPermaLink="true">https://tayciryahmed.github.io/Building-Parallel-Corpora-CLBOW</guid>
+      </item>
+      
+    
+      
+      <item>
+        <title>Clause Augmentation for Better NMT</title>
+        
+          <description>&lt;p class=&quot;tldr&quot;&gt;&lt;strong&gt;In short:&lt;/strong&gt; NMT models trained on long sentences tend to repeat n-grams when translating short inputs. I split long training sentences into clauses, translated each clause using the model’s attention weights, and added the clause pairs to the training data. Adding about 3% of the available clauses raised BLEU from 49.73 to 58.31 on a clause test set and from 28.41 to 28.85 on WMT 2015. &lt;a href=&quot;/pdfs/cbs.pdf&quot;&gt;Read the paper (PDF)&lt;/a&gt;.&lt;/p&gt;
+
+</description>
+        
+        <pubDate>Sun, 01 Apr 2018 07:25:36 +0000</pubDate>
+        <link>
+        https://tayciryahmed.github.io/Clause-Augmentation-for-Better-NMT</link>
+        <guid isPermaLink="true">https://tayciryahmed.github.io/Clause-Augmentation-for-Better-NMT</guid>
+      </item>
+      
+    
+  </channel>
+</rss>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mastering the Tech Interview: A Practical Guide, from Junior to Staff · Taycir Yahmed</title>
+<meta name="description" content="How to prepare the resume, coding, system design, ML and behavioral parts of a tech interview, and what changes at senior and staff level.">
+<link rel="canonical" href="https://tayciryahmed.github.io/tech-interviews-guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mastering the Tech Interview: A Practical Guide, from Junior to Staff · Taycir Yahmed">
+<meta property="og:description" content="How to prepare the resume, coding, system design, ML and behavioral parts of a tech interview, and what changes at senior and staff level.">
+<meta property="og:url" content="https://tayciryahmed.github.io/tech-interviews-guide">
+<meta property="og:image" content="https://tayciryahmed.github.io/assets/img/taycir.jpg">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link type="application/atom+xml" rel="alternate" href="https://tayciryahmed.github.io/feed.xml" title="Taycir Yahmed" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-65JD9XK4QH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-65JD9XK4QH');
+</script>
+
+
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="/">Taycir Yahmed</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/#writing">Writing</a>
+    <a href="/projects/">Projects</a>
+    <a href="/about/">About</a>
+  </nav>
+</header>
+<main>
+<article class="post">
+  <header>
+    <h1>Mastering the Tech Interview: A Practical Guide, from Junior to Staff</h1>
+    <p class="meta"><time datetime="2024-05-27T10:30:36+00:00">27 May 2024</time> · updated December 2026 · 5 min read</p>
+  </header>
+  <div class="prose">
+<p>I’ve been on both sides of technical interviews: as a candidate at companies including Amazon, Apple, Google, Microsoft and LinkedIn, and as an interviewer. My onsite-to-offer rate has been over 80%. People often ask me how to prepare, so this guide collects what I tell them. I updated it in 2026 with a section on senior and staff interviews.</p>
+
+<h1 id="resume">Resume</h1>
+
+<p>Recruiters spend under a minute on a resume, and many companies parse it automatically first. Keep it easy for both.</p>
+
+<ul>
+  <li><strong>Use one column.</strong> Two-column templates look good but often get parsed out of order, so your experience can reach the recruiter scrambled. A plain single-column layout is safer. LaTeX templates on <a href="https://www.overleaf.com">Overleaf</a> make this easy to maintain.</li>
+  <li><strong>Keep it to one page</strong> unless you have around ten years of relevant experience.</li>
+  <li><strong>Put contact details at the top:</strong> location, email, LinkedIn and GitHub.</li>
+  <li><strong>Write impact, not tasks.</strong> A useful pattern is “Accomplished [X], as measured by [Y], by doing [Z]”. For example: “Improved device battery life by 8% by integrating a fuel gauge sensor and adding a battery-saving state.”</li>
+  <li><strong>List skills you can be interviewed on.</strong> Anything on the page is fair game.</li>
+  <li><strong>Link projects and papers</strong> so reviewers can check the work.</li>
+</ul>
+
+<p><a href="https://www.youtube.com/watch?v=BYUy1yvjHxE">Resume tips from Google recruiters</a> is a good short video on the same points.</p>
+
+<h1 id="coding-interviews">Coding interviews</h1>
+
+<p>Coding preparation is simple but takes time: learn the common data structures and algorithms, then practise problems for each topic.</p>
+
+<ul>
+  <li><a href="https://neetcode.io/practice">NeetCode</a> groups problems by pattern. If time is short, start with the Blind 75 list.</li>
+  <li>Give each problem up to an hour on your own. If you’re stuck, read the solution until you understand why it works, then solve it again a few days later.</li>
+  <li>Practise talking while you code. Interviewers grade how you reason, test and handle hints, not only the final code.</li>
+  <li>For more depth, <em>Elements of Programming Interviews</em> is a good book.</li>
+</ul>
+
+<h1 id="system-design-interviews">System design interviews</h1>
+
+<ul>
+  <li><em>Designing Data-Intensive Applications</em> by Martin Kleppmann is a strong foundation.</li>
+  <li><a href="https://www.educative.io/courses/grokking-the-system-design-interview">Grokking the System Design Interview</a> gives a structure for common questions.</li>
+  <li>Practise the shape of the conversation: clarify requirements, estimate scale, sketch the design, then go deep where the interviewer pushes. State trade-offs out loud and pick one.</li>
+</ul>
+
+<h1 id="machine-learning-interviews">Machine learning interviews</h1>
+
+<p>ML roles usually add an ML system design round, and many now include LLM-based systems.</p>
+
+<ul>
+  <li>Chip Huyen’s <a href="https://huyenchip.com/machine-learning-systems-design/design-a-machine-learning-system.html">guide to designing ML systems</a> and her book <em>AI Engineering</em> cover framing, data, evaluation and serving.</li>
+  <li>The <a href="https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks">ML tips and tricks cheat sheet</a> by Afshine and Shervine Amidi is a fast refresher on fundamentals.</li>
+  <li>For LLM products, be ready to discuss how you would evaluate quality, control cost and latency, and decide between prompting, retrieval and fine-tuning.</li>
+</ul>
+
+<h1 id="behavioral-interviews">Behavioral interviews</h1>
+
+<p>Be yourself. Interviewers want to know how you work with others, so honest stories beat polished ones.</p>
+
+<ul>
+  <li>Prepare stories in a Situation, Task, Action, Result format, and say what <em>you</em> did, not only what the team did.</li>
+  <li>Go through common behavioral questions and map each one to a story from your own career. A handful of strong stories can cover most questions.</li>
+  <li>Include at least one story about a mistake or a decision you would make differently.</li>
+</ul>
+
+<h1 id="senior-and-staff-interviews">Senior and staff interviews</h1>
+
+<p>At senior and staff level, the same rounds have a higher bar, and the focus moves from what you built to how you chose what to build and who you brought along.</p>
+
+<ul>
+  <li><strong>Scope.</strong> Pick stories where the problem crossed team boundaries, the requirements were unclear at the start, or the outcome affected customers or the business directly.</li>
+  <li><strong>Trade-offs.</strong> In design rounds, expect to defend why you chose an approach over the alternatives, and to talk about operations, cost, migration and failure modes, not only the happy path.</li>
+  <li><strong>Influence.</strong> Be ready for questions on disagreeing with a senior colleague, aligning teams with different priorities, and growing other engineers.</li>
+  <li><strong>Project deep dive.</strong> Many loops include a round on one of your past projects. Pick one you know end to end, and prepare the decisions, the numbers and what you would change.</li>
+  <li><strong>Level.</strong> Ask the recruiter which level you are interviewing for and how the company defines it. Will Larson’s <a href="https://staffeng.com/guides/staff-archetypes/">staff archetypes</a> help you describe the kind of staff engineer you are.</li>
+</ul>
+
+<h1 id="mock-interviews">Mock interviews</h1>
+
+<p>Mock interviews are the best way to find gaps before they matter. <a href="https://www.pramp.com">Pramp</a> pairs you with peers for practice, and colleagues or mentors in your network are often happy to help.</p>
+
+<h1 id="logistics">Logistics</h1>
+
+<ul>
+  <li>Ask for enough time to prepare. Two to three weeks before an onsite is usually acceptable.</li>
+  <li>Confirm the format and expectations of each round with the recruiter.</li>
+  <li>Use any accommodations the company offers.</li>
+</ul>
+
+<h1 id="it-goes-both-ways">It goes both ways</h1>
+
+<p>An interview is also your chance to judge the team. Ask about how decisions are made, how success is measured and what the first six months look like. At the offer stage, most companies will set up a call with the team or manager if you still have questions.</p>
+
+<p>If you’d like a resume review or a mock interview, reach out on <a href="https://www.linkedin.com/in/taycir/">LinkedIn</a>.</p>
+
+  </div>
+  <p class="back"><a href="/#writing">← All writing</a></p>
+</article>
+
+</main>
+<footer class="site-footer">
+  <a href="https://www.linkedin.com/in/taycir/">LinkedIn</a>
+  <a href="https://github.com/tayciryahmed">GitHub</a>
+  <a href="mailto:taycir.yahmed+website@gmail.com">Email</a>
+</footer>
+</body>
+</html>
