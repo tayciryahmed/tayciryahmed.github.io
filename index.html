@@ -1,39 +1,25 @@
 ---
 layout: default
-current: home
-class: 'home-template'
-navigation: True
+description: Senior Software Engineer at Amazon, working on speech and generative AI for Amazon Polly.
 ---
+<section class="intro">
+  <h1>{{ site.title }}</h1>
+  <p class="tagline">{{ site.tagline }}</p>
+  <p>I build speech and generative AI systems. I led the workflow behind Amazon Polly voice cloning, from proposal to launch in 11 AWS Regions, and work on the text normalization frontend shared by Amazon's speech products.</p>
+  <p>Before Amazon, I worked on search ranking at Yelp and on speech-to-text and NLP at BNP Paribas. More <a href="{{ '/about/' | relative_url }}">about me</a>.</p>
+</section>
 
-<!-- < default -->
-<!-- The tag above means: insert everything in this file
-into the {body} of the default.hbs template -->
+<h2 class="section-title">Selected work</h2>
+<ul class="list">
+  <li><a href="https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/">Amazon Polly voice cloning</a><span class="aside">2026 · launch post</span></li>
+  <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/">New languages and voices in Amazon Polly</a><span class="aside">2026 · announcement</span></li>
+  <li><a href="https://github.com/mcQA-suite/mcQA">mcQA, multiple-choice question answering library</a><span class="aside">2019 · GitHub</span></li>
+</ul>
 
-<!-- The big featured header, it uses blog cover image as a BG if available -->
-<header class="site-header outer {% if page.cover or site.cover %}" style="background-image:  url({{ site.baseurl }}{% if page.cover %}{{ page.cover }}{% elsif site.cover %}{{ site.cover }}{% endif %}) {% else %}no-cover{% endif %}">
-    <div class="inner">
-        <div class="site-header-content">
-            <h1 class="site-title">
-                {% if site.logo %}
-                    <img class="site-logo" src="{{ site.baseurl }}{{ site.logo }}" alt="{{ site.title }}"/>
-                {% else %}
-                    {{ site.title }}
-                {% endif %}
-            </h1>
-            <h2 class="site-description">{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}</h2>
-        </div>
-        {% include site-nav.html %}
-    </div>
-</header>
-
-<!-- The main content area -->
-<main id="site-main" class="site-main outer" role="main">
-    <div class="inner">
-
-        <div class="post-feed">
-            <!-- The tag below includes the markup for each post - partials/post-card.hbs -->
-            {%  include post-card.html %}
-        </div>
-
-    </div>
-</main>
+<h2 class="section-title" id="writing">Writing</h2>
+<ul class="list">
+{%- for post in site.posts %}{% unless post.archived %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="aside">{{ post.date | date: "%Y" }}{% if post.paper %} · paper{% endif %}</span></li>
+{%- endunless %}{% endfor %}
+  <li><a href="{{ '/notes/' | relative_url }}">Conference notes: EMNLP 2018, ACL 2019, ACL 2020</a><span class="aside">archive</span></li>
+</ul>
