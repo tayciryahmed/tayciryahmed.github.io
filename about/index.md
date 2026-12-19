@@ -8,13 +8,23 @@ class: page-template
 subclass: 'post page'
 ---
 
-Software Engineer with a background in Machine Learning and Speech/Language technologies. 
+I'm a senior software engineer at Amazon, working on speech and generative AI for [Amazon Polly](https://aws.amazon.com/polly/). I led the workflow behind [Polly voice cloning](https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/), from proposal to launch in 11 AWS Regions, and work on the text normalization frontend shared by Amazon's speech products, which helped Polly [add new languages](https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/) in 2026.
 
-Over the past 8 years, I’ve worked in multiple organizations on delivering software and machine learning projects across diverse domains such as automatic speech recognition, text-to-speech, search ranking and recall, and content moderation.  
+Before Amazon, I worked on search ranking at Yelp, and on speech-to-text and NLP at BNP Paribas, where I proposed and built the first models for what became [Call Analyzer](https://www.bnpparibascardif.com/en/our-value-proposition/tech-innovation/ai/).
 
-Academically, I hold three master’s degrees:  
-- **Master's in Computer Science** from [Paris Saclay University](https://www.universite-paris-saclay.fr/en)  
-- **Master of Science in Data Science** from [Telecom Paris](https://www.telecom-paris.fr/en/home)  
-- **Master of Engineering in Information and Communication Technologies** from [Sup'Com](https://www.supcom.tn/)  
+### Writing and papers
 
-Feel free to [reach out](mailto:taycir.yahmed+website@gmail.com?subject=Request for Taycir Yahmed resume&body=Hi, Can you please send me an updated version of you resume? Thanks.) if you’d like to learn more or request my resume.  
+- [Data Augmentation using Clause Segmentation and Synthetic Translation](/pdfs/cbs.pdf) ([blog post](/Clause-Augmentation-for-Better-NMT))
+- [Building Parallel Corpora Using Cross-Lingual Bag-Of-Words](/pdfs/clbow.pdf) ([blog post](/Building-Parallel-Corpora-CLBOW))
+- [Mastering the Tech Interview](/tech-interviews-guide), a guide I share with the engineers I mentor
+
+### Open source
+
+- [mcQA](https://github.com/mcQA-suite/mcQA): multiple-choice question answering with language models (author, [PyPI](https://pypi.org/project/mcqa/))
+- Contributions to [Hugging Face Datasets](https://github.com/huggingface/datasets/pull/220), [OpenNMT-py](https://github.com/OpenNMT/OpenNMT-py/commits?author=tayciryahmed) and the TensorFlow docs
+
+### Education
+
+Télécom Paris (MSc, Data Science), Université Paris-Saclay (MSc, Computer Science) and Sup'Com (Engineer's Degree).
+
+You can reach me on [LinkedIn](https://www.linkedin.com/in/taycir/) or by [email](mailto:taycir.yahmed+website@gmail.com).
