@@ -1,0 +1,11 @@
+---
+layout: page
+title: Conference notes
+description: Notes from EMNLP 2018, ACL 2019 and ACL 2020.
+---
+<p>Notes I took at NLP conferences between 2018 and 2020. They are kept as written and are not updated.</p>
+<ul class="list">
+{%- for post in site.posts %}{% if post.archived %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><span class="aside">{{ post.date | date: "%B %Y" }}</span></li>
+{%- endif %}{% endfor %}
+</ul>

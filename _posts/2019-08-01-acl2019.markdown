@@ -1,14 +1,7 @@
 ---
-layout: post
-current: post
-cover: assets/images/acl.jpg
-navigation: True
 title: ACL 2019 Highlights
 date: 2019-08-01 21:03:36
-tags:
-class: post-template
-subclass: 'post'
-author: tayciryahmed
+archived: true
 ---
 
 This post discusses highlights of the main conference of the 2019 Annual Meeting of the Association for Computational Linguistics (ACL 2019). Note that these notes are written with business applications in mind.
